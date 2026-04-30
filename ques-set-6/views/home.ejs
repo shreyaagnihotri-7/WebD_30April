@@ -1,0 +1,11 @@
+<% layout('layouts/boilerplate') %>
+
+<div class="text-center mt-5">
+    <h1 class="display-4 fw-bold">Welcome 🚀</h1>
+    <p class="lead text-secondary">Your modern authentication system</p>
+
+    <% if(!currentUser){ %>
+        <a href="/register" class="btn btn-warning btn-lg me-2">Get Started</a>
+        <a href="/login" class="btn btn-outline-light btn-lg">Login</a>
+    <% } %>
+</div>
